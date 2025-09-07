@@ -21,30 +21,30 @@ class _NormalScreenState extends State<NormalScreen> {
                 color: Colors.amber,
                 border: Border.all(color: Colors.black, width: 2.0),
               ),
-              width: 500,
-              height: 200,
+              width: 700,
+              height: 400,
               child: Text(
-                'This is a normal container\nw: 500\nh: 200, fontSize: 30',
-                style: TextStyle(fontSize: 30, color: Colors.black),
+                'This is a normal container\nw: 700\nh: 400, fontSize: 60',
+                style: TextStyle(fontSize: 60, color: Colors.black),
                 textAlign: TextAlign.center,
               ),
             ),
-            const SizedBox(height: 20),
+            const SizedBox(height: 50),
             // square box
             Container(
               decoration: BoxDecoration(
                 color: Colors.amberAccent,
                 border: Border.all(color: Colors.black, width: 2.0),
               ),
-              width: 200,
-              height: 200,
+              width: 400,
+              height: 400,
               child: Text(
-                'This is a normal square box\nw: 200',
+                'This is a normal square box\nw: 400',
                 style: TextStyle(fontSize: 30, color: Colors.black),
                 textAlign: TextAlign.center,
               ),
             ),
-            const SizedBox(height: 20),
+            const SizedBox(height: 50),
             // circle
             Container(
               decoration: BoxDecoration(
@@ -52,21 +52,21 @@ class _NormalScreenState extends State<NormalScreen> {
                 shape: BoxShape.circle,
                 border: Border.all(color: Colors.black, width: 2.0),
               ),
-              width: 200,
-              height: 200,
+              width: 400,
+              height: 400,
               child: Text(
-                'This is a normal circle\nw: 200\nh: 200',
+                'This is a normal circle\nw: 400\nh: 400',
                 style: TextStyle(fontSize: 30, color: Colors.black),
                 textAlign: TextAlign.center,
               ),
             ),
-            SizedBox(height: 20),
+            SizedBox(height: 50),
             // text
             Text(
-              'This is a normal text with font size 40',
-              style: TextStyle(fontSize: 40, color: Colors.black),
+              'This is a normal text with font size 80',
+              style: TextStyle(fontSize: 80, color: Colors.black),
             ),
-            SizedBox(height: 20),
+            SizedBox(height: 50),
           ],
         ),
       ),

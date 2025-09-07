@@ -1,3 +1,5 @@
+import 'dart:ui';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
@@ -67,22 +69,25 @@ class _AppHomeLayoutState extends State<AppHomeLayout> {
           Expanded(
             child: Container(
               color: Colors.grey.shade200,
-              child: SingleChildScrollView(
-                child: Column(
-                  children: [
-                    // banner
-                    enableSuMixin
-                        ? _BannerWidgetWithSU()
-                        : const _BannerWidget(),
-                    // horizontal list apps
-                    enableSuMixin
-                        ? _HorizontalListWithSUWidget()
-                        : const _HorizontalListWidget(),
-                    // news grid (cards)
-                    enableSuMixin
-                        ? _NewsGridWithSUWidget()
-                        : const _NewsGridWidget(),
-                  ],
+              child: ScrollConfiguration(
+                behavior: MyCustomScrollBehavior(),
+                child: SingleChildScrollView(
+                  child: Column(
+                    children: [
+                      // banner
+                      enableSuMixin
+                          ? _BannerWidgetWithSU()
+                          : const _BannerWidget(),
+                      // horizontal list apps
+                      enableSuMixin
+                          ? _HorizontalListWithSUWidget()
+                          : const _HorizontalListWidget(),
+                      // news grid (cards)
+                      enableSuMixin
+                          ? _NewsGridWithSUWidget()
+                          : const _NewsGridWidget(),
+                    ],
+                  ),
                 ),
               ),
             ),
@@ -281,4 +286,14 @@ class _NewsGridWithSUWidget extends StatelessWidget with SU {
       ),
     );
   }
+}
+
+class MyCustomScrollBehavior extends MaterialScrollBehavior {
+  @override
+  Set<PointerDeviceKind> get dragDevices => {
+    PointerDeviceKind.touch,
+    PointerDeviceKind.mouse,
+    PointerDeviceKind.stylus,
+    PointerDeviceKind.unknown,
+  };
 }

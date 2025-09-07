@@ -21,30 +21,30 @@ class _ScreenUtilTestState extends State<ScreenUtilTest> {
               color: Colors.lightBlue,
               border: Border.all(color: Colors.black, width: 2.0.sp),
             ),
-            width: 500.w,
-            height: 200.h,
+            width: 700.w,
+            height: 400.h,
             child: Text(
-              'w: 500.w = ${500.w}\nh: 200.h = ${200.h}, 30.sp = ${30.sp}',
-              style: TextStyle(fontSize: 30.sp, color: Colors.white),
+              'w: 700.w = ${700.w}\nh: 400.h = ${400.h}, 60.sp = ${60.sp}',
+              style: TextStyle(fontSize: 60.sp, color: Colors.white),
               textAlign: TextAlign.center,
             ),
           ),
-          20.verticalSpace,
+          50.verticalSpace,
           // square box
           Container(
             decoration: BoxDecoration(
               color: Colors.lightBlueAccent,
               border: Border.all(color: Colors.black, width: 2.0.sp),
             ),
-            width: 200.w,
-            height: 200.w,
+            width: 400.w,
+            height: 400.w,
             child: Text(
-              'w: 200.w = ${200.w}',
-              style: TextStyle(fontSize: 30.sp, color: Colors.white),
+              'w: 400.w = ${400.w}',
+              style: TextStyle(fontSize: 60.sp, color: Colors.white),
               textAlign: TextAlign.center,
             ),
           ),
-          20.verticalSpace,
+          50.verticalSpace,
           // circle
           Container(
             decoration: BoxDecoration(
@@ -52,21 +52,21 @@ class _ScreenUtilTestState extends State<ScreenUtilTest> {
               shape: BoxShape.circle,
               border: Border.all(color: Colors.black, width: 2.0.sp),
             ),
-            width: 200.w,
-            height: 200.w,
+            width: 400.r,
+            height: 400.r,
             child: Text(
-              'w: 200.w = ${200.w}\nh: 200.w = ${200.w}',
-              style: TextStyle(fontSize: 30.sp, color: Colors.white),
+              'radius: 400.r = ${400.r}\n',
+              style: TextStyle(fontSize: 60.sp, color: Colors.white),
               textAlign: TextAlign.center,
             ),
           ),
-          20.verticalSpace,
+          50.verticalSpace,
           // text
           Text(
-            'This is a text with 40.sp = ${40.sp}',
-            style: TextStyle(fontSize: 40.sp, color: Colors.black),
+            'This is a text with 80.sp = ${80.sp}',
+            style: TextStyle(fontSize: 80.sp, color: Colors.black),
           ),
-          20.verticalSpace,
+          50.verticalSpace,
           _UnderscoreWidget(),
         ],
       ),
@@ -81,11 +81,11 @@ class _UnderscoreWidget extends StatelessWidget {
   Widget build(BuildContext context) {
     return Container(
       color: Colors.red,
-      width: 500.w,
+      width: 700.w,
       height: 200.h,
       child: Text(
-        'w: 500.w = ${500.w}\nh: 200.h = ${200.h},',
-        style: TextStyle(fontSize: 20.sp, color: Colors.white),
+        'w: 700.w = ${700.w}\nh: 200.h = ${200.h},',
+        style: TextStyle(fontSize: 40.sp, color: Colors.white),
         textAlign: TextAlign.center,
       ),
     );
