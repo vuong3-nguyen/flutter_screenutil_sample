@@ -41,6 +41,20 @@ class _HomePageState extends State<HomePage> {
             label: Text('Check Uderscore Widget'),
             icon: Icon(Icons.screen_rotation),
           ),
+          const SizedBox(height: 10),
+          FilledButton.tonalIcon(
+            onPressed: () {
+              Navigator.of(context).push(
+                MaterialPageRoute(
+                  builder: (context) => const Scaffold(
+                    body: ScreenUtilTest()
+                  ),
+                ),
+              );
+            },
+            label: Text('Only ScreenUtil Shapes'),
+            icon: Icon(Icons.navigation),
+          ),
         ],
       ),
       body: Row(

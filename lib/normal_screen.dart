@@ -21,10 +21,10 @@ class _NormalScreenState extends State<NormalScreen> {
                 color: Colors.amber,
                 border: Border.all(color: Colors.black, width: 2.0),
               ),
-              width: 700,
-              height: 400,
+              width: 800,
+              height: 450,
               child: Text(
-                'This is a normal container\nw: 700\nh: 400, fontSize: 60',
+                'This is a normal container\nw: 800\nh: 450, fontSize: 60',
                 style: TextStyle(fontSize: 60, color: Colors.black),
                 textAlign: TextAlign.center,
               ),
